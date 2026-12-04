@@ -1,0 +1,60 @@
+[submodule "base"]
+	path = base
+	url = https://github.com/lucamarien/rawtherapee-mcp-server.git
+[submodule "reference/Azure-AI-Image-Editor-MCP"]
+	path = reference/Azure-AI-Image-Editor-MCP
+	url = https://github.com/satomic/Azure-AI-Image-Editor-MCP.git
+[submodule "reference/wix-editor-mcp"]
+	path = reference/wix-editor-mcp
+	url = https://github.com/naieum/wix-editor-mcp.git
+[submodule "reference/media-mcp-editor"]
+	path = reference/media-mcp-editor
+	url = https://github.com/ofekfell/media-mcp-editor.git
+[submodule "reference/image-editor-mcp-server"]
+	path = reference/image-editor-mcp-server
+	url = https://github.com/kentakki416/image-editor-mcp-server.git
+[submodule "reference/image-editor"]
+	path = reference/image-editor
+	url = https://github.com/IslePrince/image-editor.git
+[submodule "reference/layers-mcp"]
+	path = reference/layers-mcp
+	url = https://github.com/noisefactorllc/layers-mcp.git
+[submodule "reference/Image-Generator-MCP"]
+	path = reference/Image-Generator-MCP
+	url = https://github.com/Superset-UCSD/Image-Generator-MCP.git
+[submodule "reference/apiai-mcp-server"]
+	path = reference/apiai-mcp-server
+	url = https://github.com/antonstroberg/apiai-mcp-server.git
+[submodule "reference/Image-RAG"]
+	path = reference/Image-RAG
+	url = https://github.com/Ojasmitha/Image-RAG.git
+[submodule "reference/omnicreator-mcp"]
+	path = reference/omnicreator-mcp
+	url = https://github.com/wangneo276-lgtm/omnicreator-mcp.git
+[submodule "reference/picasso-studio"]
+	path = reference/picasso-studio
+	url = https://github.com/AfterRealm/picasso-studio.git
+[submodule "reference/dream-mcp"]
+	path = reference/dream-mcp
+	url = https://github.com/TypeDreamMoon/dream-mcp.git
+[submodule "reference/PixelForge"]
+	path = reference/PixelForge
+	url = https://github.com/Maetschl/PixelForge.git
+[submodule "reference/catbox-mcp"]
+	path = reference/catbox-mcp
+	url = https://github.com/ukanwat/catbox-mcp.git
+[submodule "reference/NeuroPaint-X"]
+	path = reference/NeuroPaint-X
+	url = https://github.com/vibeDN/NeuroPaint-X.git
+[submodule "reference/google-sites-mcp"]
+	path = reference/google-sites-mcp
+	url = https://github.com/RXDG2908/google-sites-mcp.git
+[submodule "reference/pdf-engineer"]
+	path = reference/pdf-engineer
+	url = https://github.com/chase-bratt/pdf-engineer.git
+[submodule "reference/kavero"]
+	path = reference/kavero
+	url = https://github.com/UpstandPlatform/kavero.git
+[submodule "reference/prism"]
+	path = reference/prism
+	url = https://github.com/adivadigital/prism.git
